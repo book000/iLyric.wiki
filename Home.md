@@ -1,5 +1,5 @@
 # Download & Usage
-## 1. [Releases](https://github.com/iLyric/YouTubeDLWrapper/releases) から、iLyric.exeをダウンロード
+## 1. [Releases](https://github.com/book000/iLyric/releases) から、iLyric.exeをダウンロード
 
 ![](https://i.imgur.com/twbeTcX.png)
 
